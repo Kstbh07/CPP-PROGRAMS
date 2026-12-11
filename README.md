@@ -33,6 +33,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3983-subsequence-after-one-replacement) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 | [4030-check-ascii-palindromic](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/4030-check-ascii-palindromic) |
 ## Stack
@@ -303,6 +304,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3983-subsequence-after-one-replacement) |
 | [4030-check-ascii-palindromic](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/4030-check-ascii-palindromic) |
 ## Linked List
 |  |
