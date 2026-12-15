@@ -7,7 +7,6 @@ public:
 
         int ans = 0;
 
-        // Count normal pyramids
         vector<vector<int>> dp(m, vector<int>(n, 0));
 
         for (int i = m - 1; i >= 0; i--) {
@@ -29,7 +28,6 @@ public:
             }
         }
 
-        // Reset DP for inverse pyramids
         dp.assign(m, vector<int>(n, 0));
 
         for (int i = 0; i < m; i++) {
