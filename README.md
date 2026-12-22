@@ -23,6 +23,7 @@
 | [2000-reverse-prefix-of-word](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/2000-reverse-prefix-of-word) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2301-match-substring-after-replacement](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/2301-match-substring-after-replacement) |
