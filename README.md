@@ -62,6 +62,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3842-toggle-light-bulbs) |
 | [4020-elevator-requests-i](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/4020-elevator-requests-i) |
 ## Array
 |  |
@@ -135,6 +136,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -168,6 +170,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Tree
 |  |
@@ -380,6 +383,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
