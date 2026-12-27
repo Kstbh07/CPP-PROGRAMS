@@ -39,6 +39,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3983-subsequence-after-one-replacement) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 | [4030-check-ascii-palindromic](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/4030-check-ascii-palindromic) |
@@ -63,6 +64,7 @@
 | [3360-stone-removal-game](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/4020-elevator-requests-i) |
 ## Array
 |  |
@@ -302,6 +304,7 @@
 | [3870-count-commas-in-range](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/3894-traffic-signal-color) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/Kstbh07/CPP-PROGRAMS/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 ## Bit Manipulation
 |  |
